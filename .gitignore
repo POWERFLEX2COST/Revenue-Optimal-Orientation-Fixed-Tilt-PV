@@ -4,3 +4,7 @@ __pycache__/
 code/cache/gem/
 code/cache/naturalearth/
 code/figuras_tilt_azimut/
+code/cache/por_anio_*.npy
+code/cache/_p_*.npy
+results/figures/*.pdf
+results/figures/*.png

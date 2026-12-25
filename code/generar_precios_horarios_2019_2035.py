@@ -17,7 +17,7 @@ horario (2026-2035) construida a partir de 3 fuentes distintas:
      mercado electrico): 2030 = 53.75 EUR/MWh, 2035 = 50.0 EUR/MWh.
      Son los unicos dos puntos de referencia absolutos para el futuro.
 
-  D) proyeccion_2019_2035_regresionRidgeXGBoost_definitivo.csv
+  D) proyeccion_2019_2035_v3.csv
      -> Para cada hora, el % que representa el precio de esa hora sobre
         el precio medio del MES al que pertenece (salida de un modelo
         Ridge/XGBoost). Se usan unicamente las filas 2026-2035 (para el
@@ -70,7 +70,7 @@ precio_medio_anual_2025 = hist.loc[hist['Anio'] == 2025, 'Precio_Medio_Anual'].i
 #    2025 (real) -> 2030 (captura) -> 2035 (captura)
 # =================================================================
 anchor_years = [2025, 2030, 2035]
-anchor_prices = [precio_medio_anual_2025, 53.75, 50.0]
+anchor_prices = [precio_medio_anual_2025, 59.80, 53.00]   # futuros OMIP
 
 anio_range = np.arange(2026, 2036)
 precio_medio_anual_proj = pd.Series(
@@ -97,7 +97,7 @@ for r in rows[1:]:
     if y is not None and 2026 <= y <= 2035:
         ratio_mensual[y] = {m: r[m] for m in meses_cols}
 
-proj_raw = pd.read_csv(BASE / "proyeccion_2019_2035_regresionRidgeXGBoost_definitivo.csv")
+proj_raw = pd.read_csv(BASE / "proyeccion_2019_2035_v3.csv").iloc[:, :6]   # Paper 1 revisado (R1)
 proj_raw.columns = ['timestamp', 'Fecha', 'hora', 'Anio', 'mes', 'pct']
 horas_por_mes = (
     proj_raw[(proj_raw['Anio'] >= 2026) & (proj_raw['Anio'] <= 2035)]

@@ -1,0 +1,11 @@
+-> fig_absolute_price_evolution
+   max 2025 42.0 -3.0 57.21
+   max 2035 74.0 84.0 9.11
+-> fig_tilt_azimut_heatmap
+-> fig_shading_gcr
+-> fig_countries_east_west
+Fig. A.1 skipped: GEM / Natural Earth files not found (see README)
+-> fig_sensibilidad_azimut
+-> fig_sensibilidad_tilt
+-> fig_sensibilidad_azimut_prodopt
+-> fig_sensibilidad_tilt_prodopt

@@ -1,0 +1,1 @@
+max |dif| horaria con pvlib en 30 casos: 6.7e-16 kW/kWp; 10 ms por orientacion (4 GCR)

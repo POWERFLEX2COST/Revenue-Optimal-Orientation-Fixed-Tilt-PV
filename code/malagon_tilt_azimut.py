@@ -135,7 +135,7 @@ def download_omie_range(start, end, cache_csv):
 # 2. Recurso solar (PVGIS TMY, huso horario Europe/Madrid)
 # --------------------------------------------------------------------------
 
-def get_malagon_tmy(cache_csv, mid_hour=True):
+def _tmy_pvgis(cache_csv, mid_hour=True):
     """TMY de PVGIS (API v5.3, PVGIS-SARAH3) para Malagon.
 
     Con mid_hour=True (lo que usa todo el estudio) cada registro se desplaza al
@@ -265,7 +265,7 @@ def gcr_idae(tilt):
 GCR_REF = round(float(gcr_idae(36)), 3)
 
 
-def ac_power_for_orientation(tilt, azimut_rel_sur, tmy, solpos, dni_extra, airmass_abs, gcr=None):
+def _ac_pvlib(tilt, azimut_rel_sur, tmy, solpos, dni_extra, airmass_abs, gcr=None):
     """Potencia AC horaria (kW por kWp). Con gcr=None, generador aislado sin
     sombras; con gcr, fila interior de un campo de filas infinitas con ese GCR,
     perpendiculares al azimut del panel: sombra geometrica de la directa
@@ -304,6 +304,23 @@ def ac_power_for_orientation(tilt, azimut_rel_sur, tmy, solpos, dni_extra, airma
     cell_temp = pvlib.temperature.faiman(poa_global, tmy["temp_air"], tmy["wind_speed"])
     dc = pvlib.pvsystem.pvwatts_dc(poa_efectiva, cell_temp, pdc0=PDC0, gamma_pdc=GAMMA_PDC)
     return dc * SYSTEM_LOSSES
+
+
+# Caso base del paper: produccion horaria media de 19 anios meteorologicos (motor19.py). Las dos funciones conservan la
+# firma original para que el resto de scripts no cambie; los argumentos de meteorologia se ignoran.
+def get_malagon_tmy(cache_csv=None, mid_hour=True):
+    import motor19
+    m = motor19.espania()
+    cols = ["ghi", "dni", "dhi", "temp_air", "relative_humidity", "wind_speed", "pressure"]
+    t = pd.DataFrame(m.d[cols].values.reshape(19, 8760, len(cols)).mean(axis=0), columns=cols, index=m.idx)
+    t.index = t.index.tz_convert("Europe/Madrid")
+    return t
+
+
+def ac_power_for_orientation(tilt, azimut_rel_sur, tmy, solpos=None, dni_extra=None, airmass_abs=None, gcr=None):
+    import motor19
+    assert len(tmy) == 8760
+    return pd.Series(motor19.espania().ac(tilt, azimut_rel_sur, [gcr], a_r=IAM_A_R)[0].mean(axis=0), index=tmy.index)
 
 
 # --------------------------------------------------------------------------

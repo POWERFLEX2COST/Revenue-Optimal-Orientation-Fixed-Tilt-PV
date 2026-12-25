@@ -1,0 +1,174 @@
+
+== ES_gcr0.439 ref 36/0
+ 2019: ref   83.10 opt   35/-5   0.12% | E   35/-5   0.12 O   35/+1  -0.03 | O gana  0/19 | gan. max por anio 0.0..0.3 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.2; mejor O -0.1..0.0
+ 2020: ref   56.85 opt   37/-4   0.08% | E   37/-4   0.08 O   37/+1  -0.02 | O gana  0/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.0..0.1; mejor E -0.0..0.1; mejor O -0.1..0.0
+ 2021: ref  174.66 opt   39/-4   0.19% | E   39/-4   0.19 O   39/+1   0.08 | O gana  1/19 | gan. max por anio 0.1..0.3 | dise. medio por anio 0.1..0.3; mejor E 0.1..0.3; mejor O -0.0..0.2
+ 2022: ref  260.67 opt   34/-6   0.17% | E   34/-6   0.17 O   34/+1  -0.03 | O gana  0/19 | gan. max por anio 0.0..0.4 | dise. medio por anio -0.1..0.3; mejor E -0.1..0.3; mejor O -0.1..0.1
+ 2023: ref  118.69 opt   35/-7   0.20% | E   35/-7   0.20 O   35/+1  -0.04 | O gana  0/19 | gan. max por anio 0.0..0.5 | dise. medio por anio -0.1..0.4; mejor E -0.1..0.4; mejor O -0.1..0.0
+ 2024: ref   69.84 opt   40/-6   0.35% | E   40/-6   0.35 O   40/+1   0.13 | O gana  0/19 | gan. max por anio 0.2..0.6 | dise. medio por anio 0.1..0.5; mejor E 0.1..0.5; mejor O -0.1..0.3
+ 2025: ref   56.96 opt   42/-3   0.44% | E   42/-3   0.44 O   42/+1   0.37 | O gana  1/19 | gan. max por anio 0.1..0.9 | dise. medio por anio -0.0..0.8; mejor E -0.0..0.8; mejor O -0.1..0.7
+ 2026: ref   42.26 opt   41/-9   0.61% | E   41/-9   0.61 O   41/+1   0.24 | O gana  0/19 | gan. max por anio 0.4..0.9 | dise. medio por anio 0.1..0.8; mejor E 0.1..0.8; mejor O -0.0..0.5
+ 2027: ref   30.76 opt   42/-9   0.75% | E   42/-9   0.75 O   42/+1   0.40 | O gana  1/19 | gan. max por anio 0.5..1.2 | dise. medio por anio 0.2..1.1; mejor E 0.2..1.1; mejor O 0.0..0.8
+ 2028: ref   22.78 opt  46/-23   1.12% | E  46/-23   1.12 O   43/+1   0.48 | O gana  1/19 | gan. max por anio 0.6..3.9 | dise. medio por anio -1.5..2.3; mejor E -1.5..2.3; mejor O -0.2..0.9
+ 2029: ref   17.99 opt  54/-45   2.65% | E  54/-45   2.65 O  55/+46   0.70 | O gana  2/19 | gan. max por anio 1.7..6.5 | dise. medio por anio -4.5..6.1; mejor E -4.5..6.1; mejor O -2.0..4.1
+ 2030: ref   14.43 opt  62/-59   7.99% | E  62/-59   7.99 O  63/+65   3.39 | O gana  1/19 | gan. max por anio 5.5..12.2 | dise. medio por anio -2.6..11.9; mejor E -2.6..11.9; mejor O -1.2..9.0
+ 2031: ref   11.85 opt  68/-75  13.60% | E  68/-75  13.60 O  68/+74   9.36 | O gana  1/19 | gan. max por anio 10.1..18.3 | dise. medio por anio 0.5..18.2; mejor E 0.5..18.2; mejor O 5.2..15.0
+ 2032: ref    9.56 opt  71/-84  20.15% | E  71/-84  20.15 O  71/+78  19.11 | O gana  5/19 | gan. max por anio 17.8..26.5 | dise. medio por anio 7.6..26.5; mejor E 7.6..26.5; mejor O 15.0..24.9
+ 2033: ref    8.43 opt  72/-86  24.30% | E  72/-86  24.30 O  72/+81  23.86 | O gana  6/19 | gan. max por anio 21.5..32.1 | dise. medio por anio 9.5..32.1; mejor E 9.5..32.1; mejor O 19.7..30.3
+ 2034: ref    7.64 opt  73/+83  27.13% | E  72/-86  27.01 O  73/+83  27.13 | O gana  7/19 | gan. max por anio 25.2..34.7 | dise. medio por anio 22.6..34.7; mejor E 10.5..34.3; mejor O 22.6..34.7
+ 2035: ref    6.99 opt  74/+84  30.28% | E  72/-87  29.34 O  74/+84  30.28 | O gana  7/19 | gan. max por anio 26.9..40.1 | dise. medio por anio 26.0..40.1; mejor E 12.3..36.1; mejor O 26.0..40.1
+ VIDA 2026-50: ref 151.55 | opt 56/-55 4.66% (+7.06) | E 56/-55 4.66 | O 53/+48 1.96 (+2.97) | O gana 2/19 | por anio opt -4.2..8.8, positivo 18/19; mejor O -0.4..5.4, positivo 18/19 | cota 9.9%
+   1 % banda: tilt 42 68 az -68 -36 | en el mejor O banda local
+
+== ES_sin ref 36/0
+ 2019: ref   83.57 opt   36/-6   0.12% | E   36/-6   0.12 O   36/+1  -0.04 | O gana  0/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.2; mejor O -0.1..-0.0
+ 2020: ref   57.25 opt   39/-4   0.20% | E   39/-4   0.20 O   39/+1   0.09 | O gana  1/19 | gan. max por anio 0.1..0.4 | dise. medio por anio 0.0..0.4; mejor E 0.0..0.4; mejor O -0.1..0.2
+ 2021: ref  176.13 opt   41/-4   0.45% | E   41/-4   0.45 O   42/+1   0.33 | O gana  1/19 | gan. max por anio 0.2..0.7 | dise. medio por anio 0.2..0.7; mejor E 0.2..0.7; mejor O 0.1..0.6
+ 2022: ref  262.11 opt   36/-7   0.17% | E   36/-7   0.17 O   36/+1  -0.05 | O gana  0/19 | gan. max por anio 0.0..0.3 | dise. medio por anio -0.1..0.3; mejor E -0.1..0.3; mejor O -0.1..-0.0
+ 2023: ref  119.46 opt   37/-9   0.25% | E   37/-9   0.25 O   37/+1  -0.06 | O gana  0/19 | gan. max por anio 0.0..0.4 | dise. medio por anio -0.1..0.4; mejor E -0.1..0.4; mejor O -0.1..0.0
+ 2024: ref   70.64 opt   43/-9   0.86% | E   43/-9   0.86 O   43/+1   0.57 | O gana  1/19 | gan. max por anio 0.4..1.4 | dise. medio por anio 0.4..1.3; mejor E 0.4..1.3; mejor O 0.1..1.0
+ 2025: ref   57.68 opt   45/-5   1.12% | E   45/-5   1.12 O   46/+1   1.07 | O gana  3/19 | gan. max por anio 0.5..1.9 | dise. medio por anio 0.3..1.8; mejor E 0.3..1.8; mejor O 0.3..1.7
+ 2026: ref   42.85 opt  51/-36   2.63% | E  51/-36   2.63 O   46/+1   0.96 | O gana  1/19 | gan. max por anio 1.7..4.2 | dise. medio por anio -1.3..4.0; mejor E -1.3..4.0; mejor O 0.4..1.5
+ 2027: ref   31.33 opt  61/-55   7.05% | E  61/-55   7.05 O  59/+49   3.53 | O gana  1/19 | gan. max por anio 5.9..10.3 | dise. medio por anio -1.8..10.2; mejor E -1.8..10.2; mejor O 1.3..6.4
+ 2028: ref   23.33 opt  67/-65  16.02% | E  67/-65  16.02 O  67/+65  13.23 | O gana  3/19 | gan. max por anio 14.0..24.2 | dise. medio por anio 1.6..23.7; mejor E 1.6..23.7; mejor O 7.9..18.7
+ 2029: ref   18.52 opt  70/-72  25.39% | E  70/-72  25.39 O  71/+72  23.52 | O gana  3/19 | gan. max por anio 22.2..31.9 | dise. medio por anio 6.9..31.8; mejor E 6.9..31.8; mejor O 16.9..30.5
+ 2030: ref   14.95 opt  73/-76  38.21% | E  73/-76  38.21 O  73/+76  32.76 | O gana  2/19 | gan. max por anio 33.4..45.9 | dise. medio por anio 15.1..45.8; mejor E 15.1..45.8; mejor O 25.1..41.4
+ 2031: ref   12.35 opt  74/-80  49.87% | E  74/-80  49.87 O  74/+79  44.38 | O gana  2/19 | gan. max por anio 44.6..58.4 | dise. medio por anio 23.1..58.3; mejor E 23.1..58.3; mejor O 37.5..53.6
+ 2032: ref   10.03 opt  76/-83  61.45% | E  76/-83  61.45 O  76/+82  61.30 | O gana  5/19 | gan. max por anio 57.5..72.1 | dise. medio por anio 34.0..70.6; mejor E 34.0..70.6; mejor O 54.4..72.1
+ 2033: ref    8.88 opt  76/+83  69.96% | E  76/-84  69.01 O  76/+83  69.96 | O gana  8/19 | gan. max por anio 64.8..82.2 | dise. medio por anio 62.5..82.2; mejor E 37.7..79.8; mejor O 62.5..82.2
+ 2034: ref    8.07 opt  76/+84  76.06% | E  76/-84  74.25 O  76/+84  76.06 | O gana  8/19 | gan. max por anio 70.4..89.9 | dise. medio por anio 68.2..89.9; mejor E 39.5..85.9; mejor O 68.2..89.9
+ 2035: ref    7.40 opt  77/+85  81.88% | E  77/-85  78.94 O  77/+85  81.88 | O gana 10/19 | gan. max por anio 75.0..99.3 | dise. medio por anio 75.0..99.3; mejor E 42.4..88.4; mejor O 75.0..99.3
+ VIDA 2026-50: ref 156.44 | opt 70/-74 29.39% (+45.98) | E 70/-74 29.39 | O 70/+74 27.00 (+42.24) | O gana 3/19 | por anio opt 9.0..35.6, positivo 19/19; mejor O 21.2..33.2, positivo 19/19 | cota 33.5%
+   1 % banda: tilt 61 79 az -84 -64 | en el mejor O banda local
+
+== ES_gcr0.350 ref 36/0
+ 2019: ref   83.36 opt   35/-5   0.10% | E   35/-5   0.10 O   35/+1  -0.04 | O gana  0/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.2; mejor O -0.1..0.0
+ 2020: ref   57.07 opt   38/-4   0.13% | E   38/-4   0.13 O   38/+1   0.04 | O gana  1/19 | gan. max por anio 0.0..0.3 | dise. medio por anio 0.0..0.2; mejor E 0.0..0.2; mejor O -0.1..0.1
+ 2021: ref  175.49 opt   41/-3   0.31% | E   41/-3   0.31 O   40/+1   0.22 | O gana  1/19 | gan. max por anio 0.1..0.6 | dise. medio por anio 0.1..0.5; mejor E 0.1..0.5; mejor O 0.0..0.4
+ 2022: ref  261.46 opt   35/-6   0.15% | E   35/-6   0.15 O   35/+1  -0.04 | O gana  0/19 | gan. max por anio 0.0..0.3 | dise. medio por anio -0.1..0.3; mejor E -0.1..0.3; mejor O -0.1..-0.0
+ 2023: ref  119.10 opt   36/-7   0.20% | E   36/-7   0.20 O   36/+1  -0.06 | O gana  0/19 | gan. max por anio 0.0..0.4 | dise. medio por anio -0.1..0.3; mejor E -0.1..0.3; mejor O -0.1..-0.0
+ 2024: ref   70.29 opt   42/-6   0.56% | E   42/-6   0.56 O   42/+1   0.34 | O gana  0/19 | gan. max por anio 0.3..0.9 | dise. medio por anio 0.2..0.9; mejor E 0.2..0.9; mejor O -0.0..0.7
+ 2025: ref   57.36 opt   44/-3   0.76% | E   44/-3   0.76 O   44/+1   0.70 | O gana  2/19 | gan. max por anio 0.3..1.4 | dise. medio por anio 0.1..1.3; mejor E 0.1..1.3; mejor O 0.1..1.2
+ 2026: ref   42.59 opt  45/-17   1.06% | E  45/-17   1.06 O   43/+1   0.57 | O gana  1/19 | gan. max por anio 0.7..1.6 | dise. medio por anio -0.0..1.5; mejor E -0.0..1.5; mejor O 0.2..0.9
+ 2027: ref   31.08 opt  47/-23   1.73% | E  47/-23   1.73 O   46/+1   0.94 | O gana  1/19 | gan. max por anio 1.2..2.9 | dise. medio por anio -0.3..2.3; mejor E -0.3..2.3; mejor O 0.3..1.5
+ 2028: ref   23.08 opt  54/-43   3.89% | E  54/-43   3.89 O   47/+1   1.24 | O gana  1/19 | gan. max por anio 2.8..8.5 | dise. medio por anio -2.4..7.4; mejor E -2.4..7.4; mejor O 0.2..1.9
+ 2029: ref   18.28 opt  61/-60   7.59% | E  61/-60   7.59 O  60/+56   5.23 | O gana  2/19 | gan. max por anio 5.7..11.9 | dise. medio por anio -2.2..11.8; mejor E -2.2..11.8; mejor O 1.2..9.6
+ 2030: ref   14.72 opt  65/-69  14.79% | E  65/-69  14.79 O  64/+65   9.11 | O gana  1/19 | gan. max por anio 11.8..19.4 | dise. medio por anio 2.1..19.3; mejor E 2.1..19.3; mejor O 3.9..15.0
+ 2031: ref   12.12 opt  68/-73  21.37% | E  68/-73  21.37 O  68/+75  15.64 | O gana  1/19 | gan. max por anio 17.5..26.3 | dise. medio por anio 6.9..26.2; mejor E 6.9..26.2; mejor O 10.8..22.0
+ 2032: ref    9.81 opt  70/-80  27.98% | E  70/-80  27.98 O  70/+81  26.30 | O gana  4/19 | gan. max por anio 25.4..34.6 | dise. medio por anio 14.2..34.6; mejor E 14.2..34.6; mejor O 21.4..32.9
+ 2033: ref    8.66 opt  71/-83  32.28% | E  71/-83  32.28 O  71/+83  31.45 | O gana  5/19 | gan. max por anio 29.1..40.5 | dise. medio por anio 16.0..40.5; mejor E 16.0..40.5; mejor O 26.5..38.7
+ 2034: ref    7.87 opt  71/-84  35.10% | E  71/-84  35.10 O  71/+85  34.99 | O gana  7/19 | gan. max por anio 32.7..43.4 | dise. medio por anio 16.9..42.8; mejor E 16.9..42.8; mejor O 30.0..43.4
+ 2035: ref    7.20 opt  72/+86  38.39% | E  72/-85  37.50 O  72/+86  38.39 | O gana  7/19 | gan. max por anio 34.4..49.2 | dise. medio por anio 33.9..49.2; mejor E 18.7..44.5; mejor O 33.9..49.2
+ VIDA 2026-50: ref 154.18 | opt 59/-62 9.57% (+14.76) | E 59/-62 9.57 | O 57/+57 6.59 (+10.16) | O gana 2/19 | por anio opt -0.9..14.0, positivo 18/19; mejor O 3.2..10.5, positivo 19/19 | cota 14.2%
+   1 % banda: tilt 48 71 az -75 -48 | en el mejor O banda local
+
+== ES_gcr0.550 ref 36/0
+ 2019: ref   82.14 opt   32/-5   0.35% | E   32/-5   0.35 O   32/+1   0.22 | O gana  0/19 | gan. max por anio 0.2..0.5 | dise. medio por anio 0.2..0.5; mejor E 0.2..0.5; mejor O 0.1..0.3
+ 2020: ref   56.02 opt   33/-4   0.16% | E   33/-4   0.16 O   33/+1   0.06 | O gana  0/19 | gan. max por anio 0.1..0.3 | dise. medio por anio 0.0..0.3; mejor E 0.0..0.3; mejor O -0.0..0.1
+ 2021: ref  171.46 opt   34/-5   0.13% | E   34/-5   0.13 O   34/+1  -0.00 | O gana  0/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.0..0.2; mejor E -0.0..0.2; mejor O -0.1..0.0
+ 2022: ref  257.93 opt   32/-6   0.37% | E   32/-6   0.37 O   32/+1   0.19 | O gana  0/19 | gan. max por anio 0.2..0.6 | dise. medio por anio 0.1..0.6; mejor E 0.1..0.6; mejor O 0.1..0.3
+ 2023: ref  117.27 opt   32/-6   0.40% | E   32/-6   0.40 O   32/+1   0.18 | O gana  0/19 | gan. max por anio 0.2..0.7 | dise. medio por anio 0.2..0.7; mejor E 0.2..0.7; mejor O 0.0..0.3
+ 2024: ref   68.22 opt   34/-7   0.30% | E   34/-7   0.30 O   34/+1   0.00 | O gana  0/19 | gan. max por anio 0.1..0.5 | dise. medio por anio -0.0..0.5; mejor E -0.0..0.5; mejor O -0.1..0.1
+ 2025: ref   55.55 opt   35/-4   0.08% | E   35/-4   0.08 O   35/+1  -0.04 | O gana  0/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.2; mejor O -0.1..0.0
+ 2026: ref   41.18 opt   35/-8   0.35% | E   35/-8   0.35 O   35/+1  -0.07 | O gana  0/19 | gan. max por anio 0.0..0.7 | dise. medio por anio -0.1..0.6; mejor E -0.1..0.6; mejor O -0.1..-0.0
+ 2027: ref   29.79 opt   35/-9   0.39% | E   35/-9   0.39 O   35/+1  -0.07 | O gana  1/19 | gan. max por anio 0.1..0.8 | dise. medio por anio -0.3..0.7; mejor E -0.3..0.7; mejor O -0.1..-0.0
+ 2028: ref   21.93 opt   34/-9   0.49% | E   34/-9   0.49 O   34/+1  -0.06 | O gana  1/19 | gan. max por anio 0.3..1.8 | dise. medio por anio -0.4..1.0; mejor E -0.4..1.0; mejor O -0.2..0.0
+ 2029: ref   17.24 opt  43/-24   0.75% | E  43/-24   0.75 O   32/+1   0.00 | O gana  2/19 | gan. max por anio 0.3..3.3 | dise. medio por anio -2.3..2.3; mejor E -2.3..2.3; mejor O -0.2..0.2
+ 2030: ref   13.78 opt  56/-44   3.67% | E  56/-44   3.67 O   30/+1   0.11 | O gana  1/19 | gan. max por anio 1.7..7.3 | dise. medio por anio -4.0..6.9; mejor E -4.0..6.9; mejor O -0.3..0.5
+ 2031: ref   11.29 opt  70/-73   8.77% | E  70/-73   8.77 O  70/+74   4.57 | O gana  1/19 | gan. max por anio 5.9..13.0 | dise. medio por anio -3.0..13.0; mejor E -3.0..13.0; mejor O 1.2..9.3
+ 2032: ref    9.08 opt  73/-82  15.15% | E  73/-82  15.15 O  73/+82  14.04 | O gana  5/19 | gan. max por anio 13.4..20.7 | dise. medio por anio 3.7..20.7; mejor E 3.7..20.7; mejor O 10.7..19.6
+ 2033: ref    8.01 opt  74/-85  19.09% | E  74/-85  19.09 O  74/+84  18.50 | O gana  6/19 | gan. max por anio 16.6..26.1 | dise. medio por anio 5.6..26.1; mejor E 5.6..26.1; mejor O 14.9..24.6
+ 2034: ref    7.27 opt  74/-85  21.66% | E  74/-85  21.66 O  74/+85  21.45 | O gana  7/19 | gan. max por anio 20.1..28.7 | dise. medio por anio 6.6..28.3; mejor E 6.6..28.3; mejor O 17.2..28.7
+ 2035: ref    6.66 opt  74/+85  24.27% | E  74/-86  23.86 O  74/+85  24.27 | O gana  7/19 | gan. max por anio 21.9..33.4 | dise. medio por anio 20.2..33.4; mejor E 8.2..29.9; mejor O 20.2..33.4
+ VIDA 2026-50: ref 145.81 | opt 43/-30 1.88% (+2.75) | E 43/-30 1.88 | O 31/+1 0.11 (+0.17) | O gana 1/19 | por anio opt -2.5..4.2, positivo 18/19; mejor O -0.1..0.3, positivo 15/19 | cota 7.3%
+   1 % banda: tilt 30 62 az -55 -8 | en el mejor O banda local
+
+== GR_con ref 35/0
+ 2019: ref   94.84 opt   34/-3   0.04% | E   34/-3   0.04 O   33/+1   0.01 | O gana  2/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.1..0.1; mejor E -0.1..0.1; mejor O -0.1..0.1
+ 2020: ref   63.49 opt   37/-2   0.05% | E   37/-2   0.05 O   37/+1   0.02 | O gana  2/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.0..0.2; mejor E -0.0..0.2; mejor O -0.1..0.1
+ 2021: ref  165.33 opt   38/-2   0.10% | E   38/-2   0.10 O   38/+1   0.08 | O gana  3/19 | gan. max por anio 0.0..0.3 | dise. medio por anio -0.0..0.2; mejor E -0.0..0.2; mejor O -0.1..0.2
+ 2022: ref  399.19 opt   32/+0   0.11% | E   32/-1   0.11 O   32/+1   0.11 | O gana  6/19 | gan. max por anio 0.0..0.3 | dise. medio por anio 0.0..0.2; mejor E 0.0..0.2; mejor O 0.0..0.2
+ 2023: ref  146.27 opt   36/-5   0.06% | E   36/-5   0.06 O   35/+1  -0.03 | O gana  1/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.2; mejor O -0.0..0.0
+ 2024: ref  107.42 opt   33/+3   0.06% | E   33/-1   0.02 O   33/+3   0.06 | O gana 17/19 | gan. max por anio 0.0..0.4 | dise. medio por anio -0.1..0.2; mejor E -0.1..0.1; mejor O -0.1..0.2
+ 2025: ref   90.77 opt   39/-4   0.18% | E   39/-4   0.18 O   39/+1   0.14 | O gana  3/19 | gan. max por anio 0.1..0.5 | dise. medio por anio -0.0..0.4; mejor E -0.0..0.4; mejor O -0.1..0.4
+ 2026: ref   72.46 opt   37/+5   0.07% | E   37/-1   0.02 O   37/+5   0.07 | O gana 12/19 | gan. max por anio 0.0..0.7 | dise. medio por anio -0.1..0.4; mejor E -0.1..0.2; mejor O -0.1..0.4
+ 2027: ref   55.86 opt   37/+8   0.27% | E   37/-1   0.02 O   37/+8   0.27 | O gana 17/19 | gan. max por anio 0.1..1.4 | dise. medio por anio 0.0..1.0; mejor E -0.1..0.2; mejor O 0.0..1.0
+ 2028: ref   45.45 opt  37/+10   0.47% | E   37/-1   0.00 O  37/+10   0.47 | O gana 17/19 | gan. max por anio 0.3..3.1 | dise. medio por anio 0.0..1.5; mejor E -0.1..0.1; mejor O 0.0..1.5
+ 2029: ref   38.54 opt  42/+34   0.88% | E   36/-1  -0.03 O  42/+34   0.88 | O gana 17/19 | gan. max por anio 0.3..5.5 | dise. medio por anio -1.4..4.5; mejor E -0.2..0.1; mejor O -1.4..4.5
+ 2030: ref   32.95 opt  51/+51   1.68% | E   38/-9   0.20 O  51/+51   1.68 | O gana 13/19 | gan. max por anio 0.5..7.8 | dise. medio por anio -2.2..7.5; mejor E -1.1..0.7; mejor O -2.2..7.5
+ 2031: ref   28.98 opt  62/+76   4.39% | E  59/-64   1.75 O  62/+76   4.39 | O gana 15/19 | gan. max por anio 1.2..11.4 | dise. medio por anio -1.5..11.4; mejor E -5.9..4.6; mejor O -1.5..11.4
+ 2032: ref   25.80 opt  64/+80   8.48% | E  60/-68   3.02 O  64/+80   8.48 | O gana 17/19 | gan. max por anio 3.6..15.2 | dise. medio por anio 2.5..15.2; mejor E -5.8..5.8; mejor O 2.5..15.2
+ 2033: ref   23.27 opt  65/+83  11.22% | E  62/-72   5.27 O  65/+83  11.22 | O gana 17/19 | gan. max por anio 5.8..18.1 | dise. medio por anio 4.7..18.1; mejor E -4.4..8.7; mejor O 4.7..18.1
+ 2034: ref   21.36 opt  66/+85  13.27% | E  63/-73   7.33 O  66/+85  13.27 | O gana 17/19 | gan. max por anio 8.1..20.4 | dise. medio por anio 6.9..20.4; mejor E -1.4..10.5; mejor O 6.9..20.4
+ 2035: ref   19.92 opt  67/+86  14.68% | E  63/-74   8.73 O  67/+86  14.68 | O gana 18/19 | gan. max por anio 9.5..23.7 | dise. medio por anio 7.3..23.7; mejor E 0.2..12.3; mejor O 7.3..23.7
+ VIDA 2026-50: ref 331.55 | opt 48/+50 1.47% (+4.87) | E 37/-9 0.10 | O 48/+50 1.47 (+4.87) | O gana 16/19 | por anio opt -2.3..6.5, positivo 14/19; mejor O -2.3..6.5, positivo 14/19 | cota 5.6%
+   1 % banda: tilt 33 61 az 8 70 | en el mejor O banda local
+
+== GR_sin ref 35/0
+ 2019: ref   95.36 opt   35/-4   0.02% | E   35/-4   0.02 O   35/+1  -0.01 | O gana  2/19 | gan. max por anio 0.0..0.1 | dise. medio por anio -0.2..0.1; mejor E -0.2..0.1; mejor O -0.0..0.0
+ 2020: ref   63.92 opt   39/-3   0.20% | E   39/-3   0.20 O   39/+1   0.16 | O gana  2/19 | gan. max por anio 0.1..0.5 | dise. medio por anio 0.0..0.4; mejor E 0.0..0.4; mejor O -0.1..0.4
+ 2021: ref  166.57 opt   40/-2   0.32% | E   40/-2   0.32 O   40/+1   0.30 | O gana  3/19 | gan. max por anio 0.1..0.7 | dise. medio por anio 0.1..0.6; mejor E 0.1..0.6; mejor O 0.0..0.6
+ 2022: ref  401.32 opt   33/+0   0.03% | E   33/-1   0.02 O   33/+1   0.02 | O gana  6/19 | gan. max por anio 0.0..0.2 | dise. medio por anio -0.0..0.1; mejor E -0.1..0.1; mejor O -0.0..0.1
+ 2023: ref  147.32 opt   38/-6   0.19% | E   38/-6   0.19 O   38/+1   0.05 | O gana  1/19 | gan. max por anio 0.1..0.4 | dise. medio por anio -0.1..0.4; mejor E -0.1..0.4; mejor O -0.1..0.2
+ 2024: ref  108.29 opt   36/+6   0.06% | E   36/-1  -0.01 O   36/+6   0.06 | O gana 15/19 | gan. max por anio 0.0..0.7 | dise. medio por anio -0.0..0.4; mejor E -0.1..0.1; mejor O -0.0..0.4
+ 2025: ref   91.63 opt   42/-5   0.59% | E   42/-5   0.59 O   42/+1   0.51 | O gana  3/19 | gan. max por anio 0.3..1.0 | dise. medio por anio 0.3..1.0; mejor E 0.3..1.0; mejor O 0.1..1.0
+ 2026: ref   73.29 opt   41/-6   0.40% | E   41/-6   0.40 O   40/+7   0.39 | O gana  6/19 | gan. max por anio 0.2..2.2 | dise. medio por anio -0.2..0.8; mejor E -0.2..0.8; mejor O 0.1..1.0
+ 2027: ref   56.66 opt  59/+60   3.68% | E  48/-27   0.61 O  59/+60   3.68 | O gana 17/19 | gan. max por anio 1.3..8.9 | dise. medio por anio 0.7..8.9; mejor E -3.2..1.5; mejor O 0.7..8.9
+ 2028: ref   46.24 opt  65/+70  10.73% | E  62/-58   3.99 O  65/+70  10.73 | O gana 19/19 | gan. max por anio 6.6..17.8 | dise. medio por anio 6.4..17.8; mejor E -4.8..6.9; mejor O 6.4..17.8
+ 2029: ref   39.32 opt  67/+75  17.29% | E  65/-63   8.33 O  67/+75  17.29 | O gana 19/19 | gan. max por anio 11.9..26.0 | dise. medio por anio 11.8..26.0; mejor E -1.4..12.0; mejor O 11.8..26.0
+ 2030: ref   33.72 opt  70/+79  23.35% | E  67/-67  14.81 O  70/+79  23.35 | O gana 19/19 | gan. max por anio 17.4..34.4 | dise. medio por anio 17.2..34.4; mejor E 3.2..19.1; mejor O 17.2..34.4
+ 2031: ref   29.73 opt  71/+83  30.07% | E  69/-70  19.60 O  71/+83  30.07 | O gana 19/19 | gan. max por anio 22.4..42.6 | dise. medio por anio 22.3..42.6; mejor E 6.6..23.9; mejor O 22.3..42.6
+ 2032: ref   26.53 opt  72/+84  37.45% | E  70/-72  22.73 O  72/+84  37.45 | O gana 19/19 | gan. max por anio 29.7..49.9 | dise. medio por anio 29.6..49.9; mejor E 8.1..27.6; mejor O 29.6..49.9
+ 2033: ref   23.97 opt  73/+85  42.88% | E  70/-73  26.57 O  73/+85  42.88 | O gana 19/19 | gan. max por anio 34.3..55.8 | dise. medio por anio 34.3..55.8; mejor E 10.8..32.0; mejor O 34.3..55.8
+ 2034: ref   22.05 opt  73/+86  47.24% | E  71/-73  29.96 O  73/+86  47.24 | O gana 19/19 | gan. max por anio 38.9..61.0 | dise. medio por anio 38.9..61.0; mejor E 14.6..34.5; mejor O 38.9..61.0
+ 2035: ref   20.59 opt  74/+87  50.41% | E  71/-73  32.45 O  74/+87  50.41 | O gana 19/19 | gan. max por anio 40.6..66.9 | dise. medio por anio 40.6..66.8; mejor E 17.0..37.5; mejor O 40.6..66.8
+ VIDA 2026-50: ref 339.04 | opt 68/+79 21.51% (+72.93) | E 65/-65 12.40 | O 68/+79 21.51 (+72.93) | O gana 19/19 | por anio opt 15.8..31.0, positivo 19/19; mejor O 15.8..31.0, positivo 19/19 | cota 24.2%
+   1 % banda: tilt 59 77 az 68 89 | en el mejor O banda local
+
+== IT_con ref 38/0
+ 2019: ref   74.95 opt   37/-7   0.26% | E   37/-7   0.26 O   37/+1  -0.06 | O gana  0/19 | gan. max por anio 0.1..0.5 | dise. medio por anio 0.1..0.4; mejor E 0.1..0.4; mejor O -0.1..-0.0
+ 2020: ref   54.26 opt   40/-7   0.28% | E   40/-7   0.28 O   40/+1  -0.02 | O gana  0/19 | gan. max por anio 0.2..0.4 | dise. medio por anio 0.1..0.4; mejor E 0.1..0.4; mejor O -0.1..0.1
+ 2021: ref  174.04 opt   41/-6   0.32% | E   41/-6   0.32 O   41/+1   0.08 | O gana  0/19 | gan. max por anio 0.2..0.5 | dise. medio por anio 0.2..0.5; mejor E 0.2..0.5; mejor O -0.1..0.2
+ 2022: ref  442.98 opt   34/-8   0.49% | E   34/-8   0.49 O   33/+1   0.17 | O gana  0/19 | gan. max por anio 0.3..0.8 | dise. medio por anio 0.3..0.8; mejor E 0.3..0.8; mejor O 0.0..0.3
+ 2023: ref  168.55 opt   39/-9   0.37% | E   39/-9   0.37 O   39/+1  -0.09 | O gana  0/19 | gan. max por anio 0.1..0.6 | dise. medio por anio 0.0..0.5; mejor E 0.0..0.5; mejor O -0.2..-0.0
+ 2024: ref  146.57 opt   37/-9   0.35% | E   37/-9   0.35 O   37/+1  -0.07 | O gana  0/19 | gan. max por anio 0.1..0.6 | dise. medio por anio 0.1..0.5; mejor E 0.1..0.5; mejor O -0.1..-0.0
+ 2025: ref  149.73 opt   38/-8   0.34% | E   38/-8   0.34 O   38/+1  -0.09 | O gana  0/19 | gan. max por anio 0.1..0.6 | dise. medio por anio 0.1..0.5; mejor E 0.1..0.5; mejor O -0.1..-0.1
+ 2026: ref  142.84 opt   38/-9   0.40% | E   38/-9   0.40 O   38/+1  -0.09 | O gana  0/19 | gan. max por anio 0.2..0.6 | dise. medio por anio 0.1..0.6; mejor E 0.1..0.6; mejor O -0.1..-0.1
+ 2027: ref  134.68 opt  38/-10   0.45% | E  38/-10   0.45 O   38/+1  -0.10 | O gana  0/19 | gan. max por anio 0.2..0.7 | dise. medio por anio 0.1..0.7; mejor E 0.1..0.7; mejor O -0.1..-0.1
+ 2028: ref  126.16 opt  39/-11   0.52% | E  39/-11   0.52 O   38/+1  -0.10 | O gana  0/19 | gan. max por anio 0.2..0.8 | dise. medio por anio 0.1..0.8; mejor E 0.1..0.8; mejor O -0.1..-0.1
+ 2029: ref  116.95 opt  39/-12   0.64% | E  39/-12   0.64 O   38/+1  -0.11 | O gana  0/19 | gan. max por anio 0.3..1.0 | dise. medio por anio 0.2..0.9; mejor E 0.2..0.9; mejor O -0.1..-0.1
+ 2030: ref  107.88 opt  40/-16   0.84% | E  40/-16   0.84 O   38/+1  -0.13 | O gana  0/19 | gan. max por anio 0.4..1.4 | dise. medio por anio 0.1..1.2; mejor E 0.1..1.2; mejor O -0.1..-0.1
+ 2031: ref   98.88 opt  41/-20   1.09% | E  41/-20   1.09 O   39/+1  -0.14 | O gana  0/19 | gan. max por anio 0.5..1.8 | dise. medio por anio 0.2..1.7; mejor E 0.2..1.7; mejor O -0.2..-0.1
+ 2032: ref   90.37 opt  41/-21   1.33% | E  41/-21   1.33 O   39/+1  -0.14 | O gana  0/19 | gan. max por anio 0.5..2.1 | dise. medio por anio 0.3..1.9; mejor E 0.3..1.9; mejor O -0.2..-0.1
+ 2033: ref   81.79 opt  41/-23   1.67% | E  41/-23   1.67 O   39/+1  -0.16 | O gana  0/19 | gan. max por anio 0.6..2.6 | dise. medio por anio 0.5..2.4; mejor E 0.5..2.4; mejor O -0.2..-0.1
+ 2034: ref   73.60 opt  42/-25   2.16% | E  42/-25   2.16 O   39/+1  -0.17 | O gana  0/19 | gan. max por anio 0.9..3.3 | dise. medio por anio 0.7..3.1; mejor E 0.7..3.1; mejor O -0.3..-0.1
+ 2035: ref   66.10 opt  43/-28   2.77% | E  43/-28   2.77 O   39/+1  -0.19 | O gana  0/19 | gan. max por anio 1.1..4.4 | dise. medio por anio 0.8..4.0; mejor E 0.8..4.0; mejor O -0.3..-0.1
+ VIDA 2026-50: ref 955.51 | opt 41/-20 1.14% (+10.93) | E 41/-20 1.14 | O 38/+1 -0.14 (-1.35) | O gana 0/19 | por anio opt 0.2..1.7, positivo 19/19; mejor O -0.2..-0.1, positivo 0/19 | cota 1.4%
+   1 % banda: tilt 31 49 az -35 -2 | en el mejor O banda local
+
+== IT_sin ref 38/0
+ 2019: ref   75.35 opt   39/-9   0.30% | E   39/-9   0.30 O   38/+1  -0.07 | O gana  0/19 | gan. max por anio 0.1..0.5 | dise. medio por anio -0.0..0.5; mejor E -0.0..0.5; mejor O -0.1..-0.0
+ 2020: ref   54.62 opt   42/-9   0.50% | E   42/-9   0.50 O   42/+1   0.10 | O gana  0/19 | gan. max por anio 0.3..0.8 | dise. medio por anio 0.2..0.7; mejor E 0.2..0.7; mejor O -0.1..0.3
+ 2021: ref  175.34 opt   44/-8   0.63% | E   44/-8   0.63 O   43/+1   0.29 | O gana  0/19 | gan. max por anio 0.4..1.0 | dise. medio por anio 0.3..0.9; mejor E 0.3..0.9; mejor O 0.0..0.6
+ 2022: ref  445.05 opt   35/-9   0.42% | E   35/-9   0.42 O   35/+1   0.07 | O gana  0/19 | gan. max por anio 0.2..0.8 | dise. medio por anio 0.1..0.7; mejor E 0.1..0.7; mejor O -0.0..0.2
+ 2023: ref  169.58 opt  41/-11   0.55% | E  41/-11   0.55 O   40/+1  -0.04 | O gana  0/19 | gan. max por anio 0.2..0.8 | dise. medio por anio 0.1..0.7; mejor E 0.1..0.7; mejor O -0.2..0.1
+ 2024: ref  147.49 opt  39/-11   0.43% | E  39/-11   0.43 O   38/+1  -0.08 | O gana  0/19 | gan. max por anio 0.1..0.7 | dise. medio por anio 0.0..0.6; mejor E 0.0..0.6; mejor O -0.1..-0.0
+ 2025: ref  150.67 opt  41/-11   0.50% | E  41/-11   0.50 O   40/+1  -0.05 | O gana  0/19 | gan. max por anio 0.2..0.8 | dise. medio por anio 0.1..0.7; mejor E 0.1..0.7; mejor O -0.2..0.0
+ 2026: ref  143.78 opt  41/-13   0.60% | E  41/-13   0.60 O   40/+1  -0.06 | O gana  0/19 | gan. max por anio 0.2..0.9 | dise. medio por anio 0.1..0.9; mejor E 0.1..0.9; mejor O -0.2..0.0
+ 2027: ref  135.60 opt  41/-15   0.69% | E  41/-15   0.69 O   40/+1  -0.06 | O gana  0/19 | gan. max por anio 0.3..1.1 | dise. medio por anio 0.1..1.0; mejor E 0.1..1.0; mejor O -0.2..0.0
+ 2028: ref  127.06 opt  42/-19   0.86% | E  42/-19   0.86 O   40/+1  -0.06 | O gana  0/19 | gan. max por anio 0.3..1.3 | dise. medio por anio 0.0..1.3; mejor E 0.0..1.3; mejor O -0.2..0.1
+ 2029: ref  117.82 opt  43/-21   1.14% | E  43/-21   1.14 O   40/+1  -0.06 | O gana  0/19 | gan. max por anio 0.4..1.7 | dise. medio por anio 0.1..1.7; mejor E 0.1..1.7; mejor O -0.2..0.1
+ 2030: ref  108.73 opt  43/-23   1.57% | E  43/-23   1.57 O   40/+1  -0.06 | O gana  0/19 | gan. max por anio 0.5..2.3 | dise. medio por anio 0.3..2.2; mejor E 0.3..2.2; mejor O -0.2..0.1
+ 2031: ref   99.70 opt  44/-25   2.04% | E  44/-25   2.04 O   41/+1  -0.05 | O gana  0/19 | gan. max por anio 0.9..2.9 | dise. medio por anio 0.7..2.7; mejor E 0.7..2.7; mejor O -0.2..0.1
+ 2032: ref   91.16 opt  45/-28   2.49% | E  45/-28   2.49 O   41/+1  -0.05 | O gana  0/19 | gan. max por anio 1.0..3.6 | dise. medio por anio 0.7..3.4; mejor E 0.7..3.4; mejor O -0.2..0.1
+ 2033: ref   82.56 opt  48/-36   3.23% | E  48/-36   3.23 O   41/+1  -0.05 | O gana  0/19 | gan. max por anio 1.4..4.7 | dise. medio por anio 0.6..4.5; mejor E 0.6..4.5; mejor O -0.2..0.1
+ 2034: ref   74.34 opt  50/-40   4.49% | E  50/-40   4.49 O   41/+1  -0.05 | O gana  0/19 | gan. max por anio 1.8..6.4 | dise. medio por anio 1.2..6.3; mejor E 1.2..6.3; mejor O -0.2..0.1
+ 2035: ref   66.82 opt  52/-44   6.02% | E  52/-44   6.02 O   42/+1  -0.05 | O gana  0/19 | gan. max por anio 2.4..8.6 | dise. medio por anio 1.8..8.2; mejor E 1.8..8.2; mejor O -0.3..0.2
+ VIDA 2026-50: ref 963.75 | opt 44/-26 2.18% (+21.01) | E 44/-26 2.18 | O 41/+1 -0.06 (-0.57) | O gana 0/19 | por anio opt 0.6..3.0, positivo 19/19; mejor O -0.2..0.1, positivo 4/19 | cota 2.8%
+   1 % banda: tilt 35 54 az -44 -10 | en el mejor O banda local
+sol<15 (74, 84) 2035 energia 9.0 ingreso 68.6 | ingreso en mañana 15 %
+sol<15 (72, -86) 2035 energia 8.3 ingreso 64.9 | ingreso en mañana 85 %
+sol<15 (36, 0) 2035 energia 4.8 ingreso 67.8 | ingreso en mañana 50 %
+E 36/0 por anio 1632.0624 1787.2817 horas precio<=0 2035 3115
+GR E ref [1502.01838565]
+IT E ref [1490.84728937]

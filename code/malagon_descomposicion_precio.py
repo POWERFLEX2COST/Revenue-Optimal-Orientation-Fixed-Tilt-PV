@@ -95,7 +95,7 @@ def precios_proyectados(ratios_constantes, forma_2025, con_2024=False):
     p2025 = hist.loc[hist.Anio == 2025, "PMA"].iloc[0]
     nivel = dict(zip(ANIOS_PROY, np.interp(list(ANIOS_PROY), [2025, 2030, 2035], [p2025, *ANCLAS.values()])))
 
-    proj = pd.read_csv(P1 / "proyeccion_2019_2035_regresionRidgeXGBoost_definitivo.csv")
+    proj = pd.read_csv(P1 / "proyeccion_2019_2035_v3.csv").iloc[:, :6]   # Paper 1 revisado (R1)
     proj.columns = ["timestamp", "Fecha", "hora", "Anio", "mes", "pct"]
     proj["Fecha"] = pd.to_datetime(proj["Fecha"], format="mixed")
     proj = proj[proj.Anio.isin(ANIOS_PROY)].copy()
