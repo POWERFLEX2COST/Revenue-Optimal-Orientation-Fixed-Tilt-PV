@@ -1,4 +1,4 @@
-# East or West? Revenue-optimal orientation of fixed-tilt PV plants under price cannibalization and inter-row shading
+# Revenue-optimal orientation of fixed-tilt PV plants under price cannibalization and inter-row shading
 
 Code and data for the paper by Ángel Arcos Vargas and Luis Galiana Fajardo (University of Seville, POWERFLEX2COST project), which finds the tilt and azimuth that maximize the day-ahead market revenue of a fixed-tilt, monofacial utility-scale PV plant, 2019–2035, with inter-row shading at a constant ground coverage ratio, and values the reorientation for a new and an existing plant. The method is developed for Spain and then applied to Greece and Italy.
 
