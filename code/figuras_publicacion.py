@@ -126,11 +126,18 @@ def fig_shading():
                     label=None if lado else l, zorder=2)
         for y in (2030, 2035):                                  # sin sombras: fuera/arriba; con sombras: dentro/abajo
             r = d[d.year == y].iloc[0]; e = -1 if r.az < 0 else 1
-            a2.annotate(str(y), (r.az, r.tilt), xytext=(0, 6) if k == 0 else (-e * 7, -3 if e < 0 else -10), textcoords="offset points",
-                        ha="center" if k == 0 else "left" if e < 0 else "right", fontsize=8, color=c if k else INK2)
+            a2.annotate(str(y), (r.az, r.tilt), xytext=((7, 1) if e < 0 else (0, 6)) if k == 0 else (-e * 7, -3 if e < 0 else -10), textcoords="offset points",
+                        ha=("left" if e < 0 else "center") if k == 0 else "left" if e < 0 else "right", fontsize=8, color=c if k else INK2)
+    for (k, c, mk), arch in zip(((0, grey, "o"), (2, RAMP[3], "D")), ("barrido_multiyear.csv", "barrido_multiyear_gcr0.439.csv")):
+        b = pd.read_csv(SRC / "cache" / arch); b = b[b.Azimut_rel_Sur < 0]          # best East once West leads
+        d = data[sh.CASES[k][0]]; q = [b.loc[b[f"Ingreso_{int(y)}"].idxmax()] for y in sorted(d.year[(d.az > 20)])]
+        a2.scatter([e.Azimut_rel_Sur for e in q], [e.Tilt for e in q], marker=mk, s=24, facecolor="white", edgecolor=c, lw=1, zorder=3,
+                   label="Best East, once West leads" if k else None)
+        a2.annotate("2035", (q[-1].Azimut_rel_Sur, q[-1].Tilt), xytext=(-2, 7) if k == 0 else (-3, -13), textcoords="offset points", ha="center",
+                    fontsize=8, color=c if k else INK2)
     a2.scatter([0], [36], marker="X", s=48, color="white", edgecolor=INK, lw=1, zorder=5, label="Reference (36° / 0°)")
     a2.axvline(0, color=AXIS, lw=0.8, ls=":", zorder=1)
-    a2.set(xlim=(-105, 105), ylim=(5, 86), ylabel="Tilt (°)", xlabel="Azimuth relative to South (°)\nnegative = East, positive = West")
+    a2.set(xlim=(-108, 105), ylim=(-2, 88), ylabel="Tilt (°)", xlabel="Azimuth relative to South (°)\nnegative = East, positive = West")
     a2.legend(loc="lower center", frameon=False, borderaxespad=0.1); a2.set_title("(b) Trajectory of the maximum, 2019–2035", loc="left")
     for ax in (a1, a2): ax.grid(True); open_axes(ax)
     save(fig, "fig_shading_gcr")
